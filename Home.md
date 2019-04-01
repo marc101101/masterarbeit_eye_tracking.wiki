@@ -5,7 +5,7 @@
 * Ziel ist es die Grundfunktionalität des Python Servers zu gewährleisten (Daten empfangen / Daten parsen / Daten abspeichern / Daten weiterleiten auf Socket)
 * Ziel Oberseminar Vortrag Bestätigung durch Prof. Wolff und Prof. Ludwig
 
-## Tickets
+## Tickets done
 * #1
 * #2
 * #3
