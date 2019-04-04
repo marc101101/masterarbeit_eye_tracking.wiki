@@ -1,4 +1,4 @@
-# Sprint - 0.0.1
+# Sprint - 0.0.1 (1.4.2019 - 7.4.2019)
 Vorbereitung: https://docs.google.com/document/d/1KK2vSIQwShcnt8iVTgGgIZmvdRS-jk0HswN9V7lHiJk/edit
 
 ## Short: 
