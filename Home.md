@@ -1,4 +1,6 @@
 # Sprint - 0.0.1
+Vorbereitung: https://docs.google.com/document/d/1KK2vSIQwShcnt8iVTgGgIZmvdRS-jk0HswN9V7lHiJk/edit
+
 ## Short: 
 * Ziel ist eine Halterung für die Kamera zu bauen
 * Ziel ist ein erstes Web - Prototyp
@@ -11,6 +13,6 @@
 * #3
 
 ## Wichtige Anmerkungen
-Sprint 0.0.2: Webclient implementieren / Weitere Interfaces bauen / Weiterleitung der Daten in Netzwerk testen
+Sprint 0.0.2: WebClient implementieren / Weitere Interfaces bauen / Weiterleitung der Daten in Netzwerk testen
 
 ***
