@@ -15,6 +15,7 @@ Vorbereitung: https://docs.google.com/document/d/1KK2vSIQwShcnt8iVTgGgIZmvdRS-jk
 ## Wichtige Anmerkungen Gespräch Ludwig 3.4.2019
 * Antrittsvortrag massiv kürzen
 * Möglichkeit des Vortrags in Informationswissenschafts Oberseminar
-* Titel: Machbarkeitsstudie zur Erkennung des "Focus of attention" in einer frei konfigurierbaren Küche
+* Titel: Machbarkeitsstudie zur Erkennung des "focus of attention" in einer frei konfigurierbaren Küche
+* Frage: Kann man System Openface vertrauen (Validierung mit SMI Eyetracker)
 
 ***
