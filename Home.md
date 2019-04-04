@@ -12,7 +12,9 @@ Vorbereitung: https://docs.google.com/document/d/1KK2vSIQwShcnt8iVTgGgIZmvdRS-jk
 * #2
 * #3
 
-## Wichtige Anmerkungen
-Sprint 0.0.2: WebClient implementieren / Weitere Interfaces bauen / Weiterleitung der Daten in Netzwerk testen
+## Wichtige Anmerkungen Gespräch Ludwig 3.4.2019
+* Antrittsvortrag massiv kürzen
+* Möglichkeit des Vortrags in Informationswissenschafts Oberseminar
+* Titel: Machbarkeitsstudie zur Erkennung des "Focus of attention" in einer frei konfigurierbaren Küche
 
 ***
